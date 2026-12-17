@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amigos del Kebab · Estadísticas</title>
+<meta name="description" content="Resultados, actas, líderes y clasificación de CB Macasta - Amigos del Kebab.">
+<meta name="theme-color" content="#040606">
+<link rel="icon" href="badge.webp" type="image/webp">
+<link rel="apple-touch-icon" href="badge.webp">
+<meta property="og:title" content="Amigos del Kebab · Estadísticas">
+<meta property="og:description" content="Resultados, actas, líderes y clasificación del equipo.">
+<meta property="og:image" content="badge.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0f10);--ink:light-dark(#040606,#f6f4f4);--soft:light-dark(#f3f0f0,#1b1d1e);--line:light-dark(#d8d2d2,#34373a);--mut:light-dark(#5d5657,#b9b3b3);--red:#b71e26;--rt:light-dark(#b71e26,#ff7a7f);--on:#040606;--d:"Barlow Condensed","Arial Narrow",sans-serif;--b:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 var(--b)}
+a{color:inherit}
+header{background:var(--on);color:#fff;position:sticky;top:0;z-index:5}
+.hd{max-width:1080px;margin:auto;display:flex;align-items:center;gap:12px;padding:8px 16px}
+.hd img{height:44px;width:auto}
+.hd b{font:800 22px/1 var(--d);letter-spacing:.5px;text-transform:uppercase}
+.hd small{display:block;font:600 13px var(--d);color:#ff7a7f;letter-spacing:1px;text-transform:uppercase}
+nav{max-width:1080px;margin:auto;display:flex;gap:4px;padding:0 8px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;font:700 17px var(--d);text-decoration:none;color:#d8d2d2;border-bottom:3px solid transparent;text-transform:uppercase;letter-spacing:.5px}
+nav a[aria-current=page]{color:#fff;border-color:var(--red)}
+main{max-width:1080px;margin:auto;padding:16px 16px 48px}
+h1,h2,h3{font-family:var(--d);line-height:1.1;margin:24px 0 10px}
+h1{font-size:34px;margin-top:8px}h2{font-size:26px}h3{font-size:20px}
+.mut{color:var(--mut)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.card h2{margin:0 0 8px;font-size:20px;text-transform:uppercase;letter-spacing:.5px;color:var(--rt)}
+.sc{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center}
+.sc .t{font:700 18px/1.1 var(--d)}
+.sc .n{font:800 48px/1 var(--d)}
+.sc .w{color:var(--rt)}
+.big{background:var(--on);color:#fff;border-radius:12px;padding:16px}
+.big .n{font-size:64px}
+.pill{display:inline-block;font:700 13px var(--d);letter-spacing:1px;padding:2px 8px;border-radius:99px;text-transform:uppercase}
+.pill.v{background:#2e9e4f;color:#fff}.pill.d{background:var(--red);color:#fff}.pill.p{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--red);color:#fff;font:700 17px var(--d);text-decoration:none;letter-spacing:.5px}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+th{font:700 14px var(--d);color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:120px}
+.rj{table-layout:fixed}.rj td{white-space:normal;line-height:1.25}.rj td:nth-child(1){width:40%;min-width:0}.rj td:nth-child(2){width:20%;text-align:center;font-weight:700}.rj td:nth-child(3){width:40%;text-align:right}
+tr.us td{background:color-mix(in srgb,var(--red) 12%,transparent);font-weight:600}
+td small{display:block;font-size:11px;color:var(--mut)}
+.bst{background:light-dark(#fff1c2,#4a3d12);font-weight:700}
+.gl a{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.gl a:hover{background:var(--soft)}
+.gl .j{font:700 15px var(--d);color:var(--mut);text-transform:uppercase}
+.gl .r{font:700 20px var(--d)}
+.gl .s{font:800 22px var(--d);text-align:right}
+.ld{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ld div{background:var(--soft);border-radius:10px;padding:10px 12px}
+.ld b{display:block;font:800 34px/1 var(--d);color:var(--rt)}
+.ld span{font:600 15px var(--d);text-transform:uppercase;letter-spacing:.5px;color:var(--mut)}
+.ld em{font-style:normal;display:block;font-weight:600}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.chips button{flex:none;min-height:40px;padding:0 12px;border:1.5px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);font:700 15px var(--d);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.cn{display:block;width:100%;max-width:520px;background:#2a2c2d;border-radius:8px}
+.flow{width:100%;max-width:520px;height:auto}
+.flow .l{fill:none;stroke:var(--rt);stroke-width:2;stroke-linejoin:round}
+.flow text{font:600 9px var(--d);fill:var(--mut)}
+.flow .z{stroke:var(--ink)}.flow .g{stroke:var(--line)}
+.pl{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.pl a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:12px}
+.pl a:hover{border-color:var(--red)}
+.pl b{display:block;font:800 36px/1 var(--d);color:var(--rt)}
+.pl span{font:700 19px var(--d)}
+.pl small{display:block;color:var(--mut)}
+footer{max-width:1080px;margin:auto;padding:16px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+:focus-visible{outline:3px solid #ff7a7f;outline-offset:2px}
+@media(max-width:520px){.sc .n{font-size:40px}.big .n{font-size:52px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hd"><img src="badge.webp" alt="Escudo de Amigos del Kebab"><div><b>Amigos del Kebab</b><small>CB Macasta · Estadísticas</small></div></div>
+ <nav aria-label="Secciones">
+  <a href="#/">Inicio</a><a href="#/partidos">Partidos</a><a href="#/plantilla">Plantilla</a><a href="#/liga">Liga</a>
+ </nav>
+</header>
+<main id="m" tabindex="-1"><p class="mut">Cargando…</p></main>
+<footer id="ft"></footer>
+<script>
+"use strict";
+let DATA=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const US=/KEBAB/i;
+const fdate=(d,long)=>{if(!d)return'';const x=new Date(d+'T12:00:00');return x.toLocaleDateString('es-ES',long?{weekday:'long',day:'numeric',month:'long'}:{day:'numeric',month:'short'})};
+const mmss=s=>Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0');
+const pct=(m,a)=>a?Math.round(100*m/a)+'%':'-';
+const P=id=>DATA.players.find(p=>p.id===id)||{n:'?',name:'Jugador'};
+const pts=s=>s.m1+2*s.m2+3*s.m3;
+const reb=s=>s.rd+s.ro;
+const val=s=>pts(s)+reb(s)+s.as+s.st+s.bk+s.fd-((s.a2-s.m2)+(s.a3-s.m3)+(s.a1-s.m1))-s.to-s.pf;
+const played=()=>DATA.games.filter(g=>g.us!=null&&g.ended);
+const res=g=>g.us>g.them?'v':'d';
+const abbr=n=>{const w=n.replace(/[^\p{L}\p{N}+ ]/gu,'').split(/\s+/).filter(x=>x&&!/^(C\.?B\.?|CD|de|del|la|el)$/i.test(x));if(w.length===1)return w[0].length<=6?w[0].toUpperCase():w[0].slice(0,3).toUpperCase();return w.map(x=>x[0]).join('').slice(0,4).toUpperCase()};
+const scoreLine=g=>{const a=['ADK',g.us],b=[abbr(g.rival),g.them];return(g.home?[a,b]:[b,a]).map(x=>x.join(' ')).join(' - ')};
+
+function card(g,big){const w=res(g);const L=g.home?['Amigos del Kebab',g.us,'Kebab']:[g.rival,g.them,'riv'],R=g.home?[g.rival,g.them,'riv']:['Amigos del Kebab',g.us,'Kebab'];
+ const cls=x=>x[2]==='Kebab'&&w==='v'||x[2]==='riv'&&w==='d'?'n w':'n';
+ return`<div class="sc"><div><div class="t">${esc(L[0])}</div></div><div><span class="${cls(L)}">${L[1]}</span> <span class="n">-</span> <span class="${cls(R)}">${R[1]}</span></div><div><div class="t">${esc(R[0])}</div></div></div>`}
+
+function totals(){const T={};for(const g of played().filter(g=>g.box))for(const r of g.box){const t=T[r.p]??={p:r.p,gp:0,m1:0,a1:0,m2:0,a2:0,m3:0,a3:0,rd:0,ro:0,as:0,st:0,bk:0,to:0,pf:0,fd:0,sec:0,pm:0};t.gp++;for(const k in r)if(k!=='p')t[k]+=r[k]}return Object.values(T)}
+const nStat=()=>played().filter(g=>g.box).length;
+
+function vHome(){const P1=played(),last=P1.at(-1),next=DATA.games.find(g=>g.us==null),v=P1.filter(g=>res(g)==='v').length,pf=P1.reduce((a,g)=>a+g.us,0),pc=P1.reduce((a,g)=>a+g.them,0);
+ const T=totals(),n=nStat();const lead=(lab,f,fmt)=>{if(!T.length)return'';const t=[...T].sort((a,b)=>f(b)/b.gp-f(a)/a.gp)[0];return`<div><span>${lab}</span><b>${fmt?fmt(f(t)/t.gp):(f(t)/t.gp).toFixed(1).replace('.',',')}</b><em>${esc(P(t.p).n)} ${esc(P(t.p).name)}</em></div>`};
+ const tab=DATA.league?.tabla?.rows||[],pos=tab.findIndex(r=>US.test(r.t))+1;
+ return`<h1>Temporada</h1>
+ <div class="ld" style="margin-bottom:16px"><div><span>Balance</span><b>${v}-${P1.length-v}</b><em>victorias y derrotas</em></div><div><span>Puntos a favor</span><b>${(pf/(P1.length||1)).toFixed(1).replace('.',',')}</b><em>por partido</em></div><div><span>Puntos en contra</span><b>${(pc/(P1.length||1)).toFixed(1).replace('.',',')}</b><em>por partido</em></div>${pos?`<div><span>Clasificación</span><b>${pos}º</b><em>de ${tab.length} equipos</em></div>`:''}</div>
+ <div class="grid">
+ ${last?`<section class="card big" aria-labelledby="ul"><h2 id="ul">Último partido</h2><p class="mut" style="color:#b9b3b3;margin:0 0 8px">Jornada ${last.j} · ${fdate(last.date,1)}</p>${card(last)}<p style="margin:14px 0 0">${last.box?`<a class="btn" href="#/partido/${last.id}">Ver acta</a>`:''}</p></section>`:''}
+ ${next?`<section class="card" aria-labelledby="pr"><h2 id="pr">Próximo partido</h2><p style="font:700 24px/1.2 var(--d);margin:0">${next.home?'Amigos del Kebab vs '+esc(next.rival):esc(next.rival)+' vs Amigos del Kebab'}</p><p style="margin:6px 0 0"><b>${fdate(next.date,1)}${next.time?', '+esc(next.time):''}</b><br>${esc(next.place)}<br><span class="mut">Jornada ${next.j} · ${next.home?'En casa':'Fuera'}</span></p></section>`:''}
+ </div>
+ ${T.length?`<h2>Líderes</h2><div class="ld">${lead('Puntos',pts)}${lead('Rebotes',reb)}${lead('Asistencias',t=>t.as)}${lead('Robos',t=>t.st)}${lead('Valoración',val)}</div><p class="mut">Media por partido en ${n===1?'el partido anotado':'los '+n+' partidos anotados'} con estadísticas.</p>`:''}
+ <h2>Resultados</h2><div class="gl">${[...P1].reverse().slice(0,5).map(gRow).join('')}</div><p><a class="btn o" href="#/partidos">Todos los partidos</a></p>`}
+
+function gRow(g){const done=g.us!=null&&g.ended;return`<a href="${g.box?'#/partido/'+g.id:'#/partidos'}"><span class="j">J${g.j}<br>${fdate(g.date)}</span><span><span class="r">${g.home?'vs':'en'} ${esc(g.rival)}</span><br><small class="mut">${done?(g.box?'Acta completa':'Solo resultado'):(esc(g.time)+' · '+esc(g.place))}</small></span><span class="s">${done?`<span class="pill ${res(g)}">${res(g)==='v'?'V':'D'}</span> ${g.us}-${g.them}`:'<span class="pill p">Próximo</span>'}</span></a>`}
+function vGames(){return`<h1>Partidos</h1><div class="gl">${DATA.games.map(gRow).join('')}</div>`}
+
+let shp='';
+function vGame(id){const g=DATA.games.find(x=>x.id===id);if(!g)return'<p>Partido no encontrado.</p>';
+ const Q=Object.keys(g.qs||{}).map(Number).sort((a,b)=>a-b),qn=q=>q>4?'PR'+(q-4>1?q-4:''):q+'º';
+ const rows=(g.box||[]).slice().sort((a,b)=>+P(a.p).n-+P(b.p).n),COL=[s=>s.sec,pts,s=>s.m2,s=>s.m3,s=>s.m1,reb,s=>s.as,s=>s.st,s=>s.bk,val],best=COL.map(f=>Math.max(...rows.map(f))||null);
+ const td=(s,i,txt,sub)=>`<td${best[i]!=null&&COL[i](s)===best[i]?' class="bst"':''}>${txt}${sub?`<small>${sub}</small>`:''}</td>`;
+ const line=s=>[td(s,0,s.sec?mmss(s.sec):'-'),td(s,1,pts(s)),td(s,2,s.m2+'/'+s.a2,pct(s.m2,s.a2)),td(s,3,s.m3+'/'+s.a3,pct(s.m3,s.a3)),td(s,4,s.m1+'/'+s.a1,pct(s.m1,s.a1)),td(s,5,reb(s),s.rd+'+'+s.ro),td(s,6,s.as),td(s,7,s.st),td(s,8,s.bk),`<td>${s.to}</td><td>${s.pf}</td><td>${s.pm>0?'+':''}${s.pm}</td>`,td(s,9,val(s))].join('');
+ const T=rows.reduce((t,r)=>{for(const k in r)if(k!=='p')t[k]=(t[k]||0)+r[k];return t},{});
+ const shooters=Object.keys(g.courtP||{}).sort((a,b)=>+P(a).n-+P(b).n);
+ return`<p><a href="#/partidos">← Partidos</a></p><h1>Jornada ${g.j} · ${esc(g.rival)}</h1><p class="mut">${fdate(g.date,1)}${g.time?', '+esc(g.time):''} · ${esc(g.place)}</p>
+ <div class="big">${card(g)}</div>
+ ${Q.length?`<h2>Por cuartos</h2><div class="scroll"><table style="max-width:520px"><thead><tr><th>Equipo</th>${Q.map(q=>`<th>${qn(q)}</th>`).join('')}<th>Total</th></tr></thead><tbody><tr class="us"><td>Amigos del Kebab</td>${Q.map(q=>`<td>${g.qs[q].us}</td>`).join('')}<td><b>${g.us}</b></td></tr><tr><td>${esc(g.rival)}</td>${Q.map(q=>`<td>${g.qs[q].them}</td>`).join('')}<td><b>${g.them}</b></td></tr></tbody></table></div>`:''}
+ ${rows.length?`<h2>Acta</h2><div class="scroll"><table><thead><tr><th>Jugador</th><th>Min</th><th>Pts</th><th>T2</th><th>T3</th><th>TL</th><th>Reb</th><th>As</th><th>Rob</th><th>Tap</th><th>Pér</th><th>Fal</th><th>+/-</th><th>Val</th></tr></thead><tbody>${rows.map(s=>`<tr><td><a href="#/jugador/${esc(s.p)}">${esc(P(s.p).n)} ${esc(P(s.p).name)}</a></td>${line(s)}</tr>`).join('')}<tr class="us"><td>Equipo</td><td></td><td>${pts(T)}</td><td>${T.m2}/${T.a2}<small>${pct(T.m2,T.a2)}</small></td><td>${T.m3}/${T.a3}<small>${pct(T.m3,T.a3)}</small></td><td>${T.m1}/${T.a1}<small>${pct(T.m1,T.a1)}</small></td><td>${reb(T)}<small>${T.rd}+${T.ro}</small></td><td>${T.as}</td><td>${T.st}</td><td>${T.bk}</td><td>${T.to}</td><td>${T.pf}</td><td></td><td>${val(T)}</td></tr></tbody></table></div><p class="mut">Reb: defensivos + ofensivos. Val: puntos, rebotes, asistencias, robos, tapones y faltas recibidas, menos tiros fallados, pérdidas y faltas. En amarillo, el mejor en cada columna.</p>`:''}
+ ${g.flow?.length?`<h2>Evolución del marcador</h2>${flow(g)}`:''}
+ ${g.court?`<h2>Mapa de tiro</h2><div class="chips" role="group" aria-label="Elegir jugador"><button data-shp="" aria-pressed="${!shp}">Equipo</button>${shooters.map(p=>`<button data-shp="${esc(p)}" aria-pressed="${shp===p}">${esc(P(p).n)} ${esc(P(p).name)}</button>`).join('')}</div><div id="court">${shp&&g.courtP[shp]?g.courtP[shp]:g.court}</div><p class="mut">Círculo blanco, dentro. Aspa roja, fallo. Zonas: verde más del 50 %, amarillo del 40 al 50 %, rojo menos del 40 %.</p>`:''}`}
+
+function flow(g){const len=q=>q>4?5:10,W=360,H=150,L=34,Rr=8,T=8,B=28,Q=[...new Set(g.flow.map(f=>f[0]))].sort((a,b)=>a-b),off={};let c=0;for(const q of Q){off[q]=c;c+=len(q)}const tot=Math.max(40,c);
+ const X=m=>L+(W-L-Rr)*m/tot,tm=(q,t)=>off[q]+len(q)*Math.min(1,Math.max(0,1-t/(len(q)*60)));let pu=0,pr=0,cu=0,cr=0;const ev=g.flow.map(([q,t,u,r])=>{const o=[tm(q,t),u-pu,r-pr];pu=u;pr=r;return o}).sort((a,b)=>a[0]-b[0]),pts=[[0,0],...ev.map(([m,du,dr])=>{cu+=du;cr+=dr;return[m,cu-cr]})];
+ const mx0=Math.max(4,...pts.map(p=>Math.abs(p[1]))),st=mx0>20?10:mx0>10?5:2,mx=Math.ceil(mx0/st)*st,Y=d=>T+(H-T-B)*(1-(d+mx)/(2*mx));
+ let d='';pts.forEach(([m,v],i)=>{d+=(i?` H${X(m).toFixed(1)} V`:`M${X(m).toFixed(1)} `)+Y(v).toFixed(1)});d+=` H${X(tot).toFixed(1)}`;
+ const yt=[];for(let v=-mx;v<=mx;v+=st)yt.push(v);const xt=[];for(let m=0;m<=tot;m+=10)xt.push(m);
+ return`<svg class="flow" viewBox="0 0 ${W} ${H}" role="img" aria-label="Diferencia de puntos a lo largo del partido. Por encima de 0 gana el Kebab.">${yt.map(v=>`<line class="${v?'g':'z'}" x1="${L}" x2="${W-Rr}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L-4}" y="${Y(v)+3}" text-anchor="end">${v>0?'+':''}${v}</text>`).join('')}${xt.map(m=>`<line class="g" x1="${X(m)}" x2="${X(m)}" y1="${T}" y2="${H-B}"/><text x="${X(m)}" y="${H-B+12}" text-anchor="middle">${m}'</text>`).join('')}<path class="l" d="${d}"/></svg><p class="mut">Por encima de 0 va ganando el Kebab; por debajo, ${esc(g.rival)}.</p>`}
+
+function vTeam(){const T=Object.fromEntries(totals().map(t=>[t.p,t]));return`<h1>Plantilla</h1><div class="pl">${[...DATA.players].sort((a,b)=>+a.n-+b.n).map(p=>{const t=T[p.id];return`<a href="#/jugador/${esc(p.id)}"><b>${esc(p.n)}</b><span>${esc(p.name)}</span><small>${esc(p.pos)||'&nbsp;'}</small><small>${t?(pts(t)/t.gp).toFixed(1).replace('.',',')+' pts por partido':'Sin estadísticas aún'}</small></a>`}).join('')}</div><p class="mut">Medias de los partidos anotados con estadísticas.</p>`}
+
+function vPlayer(id){const p=DATA.players.find(x=>x.id===id);if(!p)return'<p>Jugador no encontrado.</p>';const t=totals().find(x=>x.p===id);
+ const G=played().filter(g=>g.box?.some(r=>r.p===id));const c=(k,v,x)=>`<div><span>${k}</span><b>${v}</b>${x?`<em>${x}</em>`:''}</div>`,a=v=>(v/t.gp).toFixed(1).replace('.',',');
+ return`<p><a href="#/plantilla">← Plantilla</a></p><h1><span style="color:var(--rt)">${esc(p.n)}</span> ${esc(p.name)}</h1><p class="mut">${esc(p.pos)}</p>
+ ${t?`<div class="ld">${c('Puntos',a(pts(t)),'por partido')}${c('Rebotes',a(reb(t)),'por partido')}${c('Asistencias',a(t.as),'por partido')}${c('Robos',a(t.st),'por partido')}${c('Minutos',mmss(t.sec/t.gp),'por partido')}${c('Tiros de 2',pct(t.m2,t.a2),t.m2+' de '+t.a2)}${c('Triples',pct(t.m3,t.a3),t.m3+' de '+t.a3)}${c('Tiros libres',pct(t.m1,t.a1),t.m1+' de '+t.a1)}</div>
+ <h2>Partido a partido</h2><div class="scroll"><table><thead><tr><th>Partido</th><th>Min</th><th>Pts</th><th>Reb</th><th>As</th><th>Rob</th><th>Val</th></tr></thead><tbody>${G.map(g=>{const s=g.box.find(r=>r.p===id);return`<tr><td><a href="#/partido/${g.id}">J${g.j} ${g.home?'vs':'en'} ${esc(g.rival)}</a></td><td>${mmss(s.sec)}</td><td>${pts(s)}</td><td>${reb(s)}</td><td>${s.as}</td><td>${s.st}</td><td>${val(s)}</td></tr>`}).join('')}</tbody></table></div>`:'<p>Aún no tiene estadísticas en partidos anotados.</p>'}`}
+
+function vLeague(){const L=DATA.league||{},rows=L.tabla?.rows||[],M=L.partidos?.m||[],J=[...new Set(M.map(m=>m.j))].sort((a,b)=>a-b);
+ return`<h1>Liga</h1><h2>Clasificación</h2><div class="scroll"><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>P</th><th>PF</th><th>PC</th><th>Dif</th></tr></thead><tbody>${rows.map((r,i)=>`<tr class="${US.test(r.t)?'us':''}"><td>${i+1}. ${esc(r.t)}</td><td><b>${r.pts}</b></td><td>${r.pg+r.pp}</td><td>${r.pg}</td><td>${r.pp}</td><td>${r.tf??''}</td><td>${r.tc??''}</td><td>${r.tf!=null?(r.tf-r.tc>0?'+':'')+(r.tf-r.tc):''}</td></tr>`).join('')}</tbody></table></div>
+ ${L.tabla?.at?`<p class="mut">Datos del IMD de Sevilla, actualizados el ${new Date(L.tabla.at).toLocaleDateString('es-ES',{day:'numeric',month:'long'})}.</p>`:''}
+ <h2>Resultados por jornada</h2>${J.map(j=>`<h3>Jornada ${j}</h3><table class="rj"><tbody>${M.filter(m=>m.j===j).map(m=>{let sc=m.s;if(!sc&&US.test(m.h+m.a)){const g=DATA.games.find(g=>g.j===j&&g.ended&&g.us!=null);if(g)sc=US.test(m.h)?[g.us,g.them]:[g.them,g.us]}return`<tr class="${US.test(m.h+m.a)?'us':''}"><td>${esc(m.h)}</td><td>${sc?sc[0]+' - '+sc[1]:`<small>${esc(m.o||fdate(m.d))}</small>`}</td><td>${esc(m.a)}</td></tr>`}).join('')}</tbody></table>`).join('')}`}
+
+function route(){if(!DATA)return;const h=location.hash.slice(1)||'/',[,a,b]=h.split('/');let html,cur='#/';
+ if(a==='partidos'){html=vGames();cur='#/partidos'}else if(a==='partido'){html=vGame(b);cur='#/partidos'}else if(a==='plantilla'){html=vTeam();cur='#/plantilla'}else if(a==='jugador'){html=vPlayer(b);cur='#/plantilla'}else if(a==='liga'){html=vLeague();cur='#/liga'}else html=vHome();
+ $('#m').innerHTML=html;document.querySelectorAll('nav a').forEach(x=>{if(x.getAttribute('href')===cur)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
+ document.title=(a==='partido'?'Jornada '+(DATA.games.find(g=>g.id===b)?.j||'')+' · ':'')+'Amigos del Kebab · Estadísticas'}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-shp]');if(!b)return;shp=b.dataset.shp;const y=scrollY;route();scrollTo(0,y)});
+addEventListener('hashchange',()=>{shp='';route();scrollTo(0,0)});
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;$('#ft').innerHTML=`Actualizado el ${new Date(d.updated).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}. Web de aficionados de CB Macasta - Amigos del Kebab.`;route()}).catch(()=>{$('#m').innerHTML='<p>No se han podido cargar los datos. Prueba a recargar la página.</p>'});
+</script>
+</body>
+</html>
