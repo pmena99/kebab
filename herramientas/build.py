@@ -24,7 +24,7 @@ shim=('<script>window.__FAN={at:%s,b:%s};try{localStorage.setItem("mk.D",%s);loc
       'const u=JSON.parse(localStorage.getItem("mk.ui")||"{}");if(u.view==="live")u.view="box";u.tt="";u.gt="liga";localStorage.setItem("mk.ui",JSON.stringify(u))}catch(e){}</script>\n'
       %(json.dumps(at),json.dumps({k:1 for k in BLOCK}),json.dumps(json.dumps(pub,ensure_ascii=False),ensure_ascii=False)))
 NOHIDE=('pl','clk','per','eds')
-css='<style>'+','.join('[data-a="%s"]'%k for k in BLOCK if k not in NOHIDE)+'{display:none!important}.pl,#clk,[data-a=per],[data-a=eds]{pointer-events:none}</style>\n'
+css='<style>'+','.join('[data-a="%s"]'%k for k in BLOCK if k not in NOHIDE)+'{display:none!important}.pl,#clk,[data-a=per],[data-a=eds]{pointer-events:none}span.av{display:none!important}</style>\n'
 i=s.index('<script>\n{\nconst BADGE=')
 s=s[:i]+css+shim+s[i:]
 def r(a,b):
