@@ -6,6 +6,6 @@ Se ve en **https://pmena99.github.io/kebab/**
 
 ## Cómo se actualiza
 
-Los datos salen de la app con la que anotamos los partidos. Después de cada partido se genera un `data.json` nuevo con `herramientas/ext.js` y se sube aquí. La web se actualiza sola en uno o dos minutos.
+La web es la misma app con la que anotamos los partidos, en modo solo lectura para aficionados. Después de cada partido se vuelca la base de datos de la app y se regenera `index.html` con `herramientas/build.py`. GitHub Pages la publica en uno o dos minutos.
 
-No se publican edades, fotos, notas del partido, votaciones ni partidos de práctica.
+No se publican fotos, notas del partido, votaciones, asistencia a entrenamientos ni partidos de práctica.
