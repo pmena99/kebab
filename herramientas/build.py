@@ -30,12 +30,19 @@ s=s[:i]+css+shim+s[i:]
 def r(a,b):
     global s
     assert s.count(a)==1,a[:50]; s=s.replace(a,b)
-r("if(b&&!b.disabled)X[b.dataset.a]?.(b.dataset.v,e,b)","if(b&&!b.disabled&&!window.__FAN.b[b.dataset.a])X[b.dataset.a]?.(b.dataset.v,e,b)")
-r("'Sin conexión con la nube: guardado en este móvil'","'Vista para aficionados · datos del '+new Date(window.__FAN.at).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})")
-r("<title>Estadísticas Amigos del Kebab</title>","<title>Amigos del Kebab · Estadísticas</title>")
-r("${marca(...nx)?.live?'Seguir anotando':'Comenzar partido'}","${marca(...nx)?.live?'Ver en juego':window.__FAN?'Ver previa':'Comenzar partido'}")
-r("function vSetup(g){","function vSetup(g){if(window.__FAN)return bar('live')+`<div class=\"in\"><h1>${esc(noms(g).join(' - '))}</h1><p class=\"mut\">${esc(fecha(g.date))}${g.time?', '+esc(g.time):''}${g.place?'. '+esc(g.place):''}</p><p>${g.j?'Jornada '+esc(g.j)+'. ':''}Partido por jugar. Cuando se juegue, aquí estarán el acta y las jugadas.</p><p class=\"row\">${nomL(g.rival)?`<button data-a=\"inf\" data-v=\"${esc(nomL(g.rival))}\">Informe del rival</button>`:''}<button data-a=\"cart\">Cartel de previa</button></p></div>`;")
-r("function vVoto(g,R){","function vVoto(g,R){if(window.__FAN)return'';")
-r("const vNotas=()=>{","const vNotas=()=>{if(window.__FAN)return'';")
+FANAPP='let FAN=ls(' in s
+if FANAPP:
+    # la app ya trae modo espectador (FAN): solo forzarlo y poner el texto de estado de la web
+    r("let FAN=ls('ed')!==1;","let FAN=true;")
+    r("loaded?'Para ver los datos, inicia sesión en claude.ai':'Conectando…'","'Vista para aficionados · datos del '+new Date(window.__FAN.at).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})")
+    r("<title>Estadísticas Amigos del Kebab</title>","<title>Amigos del Kebab · Estadísticas</title>")
+else:
+    r("if(b&&!b.disabled)X[b.dataset.a]?.(b.dataset.v,e,b)","if(b&&!b.disabled&&!window.__FAN.b[b.dataset.a])X[b.dataset.a]?.(b.dataset.v,e,b)")
+    r("'Sin conexión con la nube: guardado en este móvil'","'Vista para aficionados · datos del '+new Date(window.__FAN.at).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})")
+    r("<title>Estadísticas Amigos del Kebab</title>","<title>Amigos del Kebab · Estadísticas</title>")
+    r("${marca(...nx)?.live?'Seguir anotando':'Comenzar partido'}","${marca(...nx)?.live?'Ver en juego':window.__FAN?'Ver previa':'Comenzar partido'}")
+    r("function vSetup(g){","function vSetup(g){if(window.__FAN)return bar('live')+`<div class=\"in\"><h1>${esc(noms(g).join(' - '))}</h1><p class=\"mut\">${esc(fecha(g.date))}${g.time?', '+esc(g.time):''}${g.place?'. '+esc(g.place):''}</p><p>${g.j?'Jornada '+esc(g.j)+'. ':''}Partido por jugar. Cuando se juegue, aquí estarán el acta y las jugadas.</p><p class=\"row\">${nomL(g.rival)?`<button data-a=\"inf\" data-v=\"${esc(nomL(g.rival))}\">Informe del rival</button>`:''}<button data-a=\"cart\">Cartel de previa</button></p></div>`;")
+    r("function vVoto(g,R){","function vVoto(g,R){if(window.__FAN)return'';")
+    r("const vNotas=()=>{","const vNotas=()=>{if(window.__FAN)return'';")
 open(out,'w',encoding='utf8').write(s)
 print('ok',len(s),{k:len(v) for k,v in pub.items()})
